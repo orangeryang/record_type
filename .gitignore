@@ -1,0 +1,11 @@
+# macOS
+.DS_Store
+
+# Swift Package Manager 构建产物（含本机绝对路径，切勿提交）
+.build/
+.swiftpm/
+Package.resolved
+
+# 打包出的 .app
+build/
+*.app
